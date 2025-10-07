@@ -1,0 +1,15 @@
+node_modules/
+.env
+logs/
+*.log
+reports/
+allure-results/
+allure-report/
+cucumber-report/
+cucumber.json
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+wdio.conf.local.js
+package-lock.json
