@@ -1,4 +1,4 @@
-# BDD Automation Repo
+# BDD Automation Test
 
 Automated **UI and API testing** using **WebdriverIO** with **Cucumber BDD**.  
 Supports **Appium-based Android testing** and **API testing with Axios**.
@@ -53,7 +53,7 @@ npm test
 
 📁 Project Structure
 ```bash
-js_automation/
+bdd_automation/
 ├── apps/
 │   └── mda-2.2.0-25.apk     
 ├── features/
